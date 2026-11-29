@@ -42,16 +42,16 @@ result = twelve_num + 8
 print(result)
 
 # Step 6: Tidy '  hELLO   leeds ' into 'Hello Leeds'.
-Untidy = '  hELLO   leeds '
-tidy = ' '.join(Untidy.split()).title()
+untidy = '  hELLO   leeds '
+tidy = ' '.join(untidy.split()).title()
 print(tidy)
 
 
 # Step 7: From the code 'HC-YRK-0193', print the store code (YRK) and the
 # number (0193).
-Code = 'HC-YRK-0193'
-store_code = Code.split('-')[1]
-number = Code.split('-')[2]
+code = 'HC-YRK-0193'
+store_code = code.split('-')[1]
+number = code.split('-')[2]
 print(f"Store code: {store_code}, Number: {number}")
 
 
@@ -63,35 +63,39 @@ print(f"Revenue: £{revenue:,.2f}")
 
 # Step 9: Split 'Latte,Tea,Muffin' into a list and print how many items it
 # has.
-Hot_drinks = 'Latte,Tea,Muffin'
-items_list = Hot_drinks.split(',')
+hot_drinks = 'Latte,Tea,Muffin'
+items_list = hot_drinks.split(',')
 print(f"Number of items: {len(items_list)}")
 
 
 # Step 10: Create a list of the five store cities, add 'Harrogate', and print
 # the list sorted A–Z.
-Cities = ['Leeds', 'York', 'Hull', 'Bradford', 'Sheffield']
-Cities.append('Harrogate')
-Cities.sort()
-print(Cities)
+cities = ['Leeds', 'York', 'Hull', 'Bradford', 'Sheffield']
+cities.append('Harrogate')
+cities.sort()
+print(cities)
 
 
 # Step 11: For orders = [12.4, 3.4, 8.8, 5.5, 6.8], print the total, the
 # average (2 dp) and the largest.
-Orders = [12.4, 3.4, 8.8, 5.5, 6.8]
-total = sum(Orders)
-average = total / len(Orders)
-largest = max(Orders)
+orders = [12.4, 3.4, 8.8, 5.5, 6.8]
+total = sum(orders)
+average = total / len(orders)
+largest = max(orders)
 print(f"Total: {total:.2f}, Average: {average:.2f}, Largest: {largest:.2f}")
 
 
 # Step 12: Print the top 2 orders from the same list, largest first.
-
+orders_sorted = sorted(orders, reverse=True)
+top_2_orders = orders_sorted[:2]
+print(f"Top 2 orders: {top_2_orders}")
 
 
 # Step 13: How many unique cities are in
 # ['Leeds','York','Leeds','Hull','York']?
-
+cities_list = ['Leeds', 'York', 'Leeds', 'Hull', 'York']
+unique_cities = set(cities_list)
+print(f"Number of unique cities: {len(unique_cities)}")
 
 
 # Step 14: Customers in March {'C1','C2','C3'} and April {'C2','C3','C4'}:
