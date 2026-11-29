@@ -36,36 +36,53 @@ print(f"Full boxes: {boxes}, Cups left over: {leftover_cups}")
 
 
 # Step 5: Convert the text '12' to a number and add 8.
-
-
+twelve_str = '12'
+twelve_num = int(twelve_str)
+result = twelve_num + 8
+print(result)
 
 # Step 6: Tidy '  hELLO   leeds ' into 'Hello Leeds'.
-
+Untidy = '  hELLO   leeds '
+tidy = ' '.join(Untidy.split()).title()
+print(tidy)
 
 
 # Step 7: From the code 'HC-YRK-0193', print the store code (YRK) and the
 # number (0193).
-
+Code = 'HC-YRK-0193'
+store_code = Code.split('-')[1]
+number = Code.split('-')[2]
+print(f"Store code: {store_code}, Number: {number}")
 
 
 # Step 8: Print 'Revenue: £7,688.04' from revenue = 7688.042 using an
 # f-string.
-
+revenue = 7688.042
+print(f"Revenue: £{revenue:,.2f}")
 
 
 # Step 9: Split 'Latte,Tea,Muffin' into a list and print how many items it
 # has.
-
+Hot_drinks = 'Latte,Tea,Muffin'
+items_list = Hot_drinks.split(',')
+print(f"Number of items: {len(items_list)}")
 
 
 # Step 10: Create a list of the five store cities, add 'Harrogate', and print
 # the list sorted A–Z.
-
+Cities = ['Leeds', 'York', 'Hull', 'Bradford', 'Sheffield']
+Cities.append('Harrogate')
+Cities.sort()
+print(Cities)
 
 
 # Step 11: For orders = [12.4, 3.4, 8.8, 5.5, 6.8], print the total, the
 # average (2 dp) and the largest.
-
+Orders = [12.4, 3.4, 8.8, 5.5, 6.8]
+total = sum(Orders)
+average = total / len(Orders)
+largest = max(Orders)
+print(f"Total: {total:.2f}, Average: {average:.2f}, Largest: {largest:.2f}")
 
 
 # Step 12: Print the top 2 orders from the same list, largest first.
