@@ -100,10 +100,18 @@ print(f"Number of unique cities: {len(unique_cities)}")
 
 # Step 14: Customers in March {'C1','C2','C3'} and April {'C2','C3','C4'}:
 # print who came back, and who was new in April.
-
+march_customers = {'C1', 'C2', 'C3'}
+april_customers = {'C2', 'C3', 'C4'}
+came_back = march_customers.intersection(april_customers)
+new_in_april = april_customers.difference(march_customers)
+print(f"Came back: {came_back}, New in April: {new_in_april}")
 
 
 # Step 15: Make a price dictionary for Latte 3.40 and Tea 2.20. Add Mocha
 # 3.70, then print Mocha's price and the price of 'Matcha' (or 'Not on menu').
-
+dict_prices = {'Latte': 3.40, 'Tea': 2.20}
+dict_prices['Mocha'] = 3.70
+mocha_price = dict_prices.get('Mocha')
+matcha_price = dict_prices.get('Matcha', 'Not on menu')
+print(f"Mocha price: £{mocha_price:.2f}, Matcha price: {matcha_price}")
 
