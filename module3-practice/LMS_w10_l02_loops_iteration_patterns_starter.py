@@ -38,13 +38,31 @@ print(by_store)
 
 
 # Step 5: range, enumerate and zip
-
+for week in range(1, 4):
+    print("Week", week)
+for i, store in enumerate(["Leeds", "York"], start=1):
+    print(i, store)
+for store, rev in zip(["Leeds", "York"], [10914, 7786]):
+    print(store, rev)
 
 
 # Step 6: while, break and continue
+stock = 5
+while stock > 0:
+    stock -= 2
+    print("Sold 2, left:", stock)
 
+for amount in [6.8, -1.0, 3.4, 99999]:
+    if amount < 0:
+        continue # skip bad value
+    if amount > 1000:
+        break # stop: something is very wrong
+    print("OK", amount)
 
 
 # Step 7: Count orders per payment method
-
-
+payment_methods = ["card", "cash", "card", "card", "cash"]
+count = {}
+for method in payment_methods:
+    count[method] = count.get(method, 0) + 1
+print(count)
