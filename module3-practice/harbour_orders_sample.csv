@@ -1,61 +1,61 @@
 order_id,order_date,store,product,quantity,unit_price,payment
-100001,2025-03-01,Hull,Latte,1,3.40,Contactless
-100002,2025-03-02,Sheffield,Soup,2,4.80,Contactless
-100003,2025-03-03,York,Latte,1,3.40,Contactless
-100004,2025-03-04,Bradford,Muffin,1,2.60,Cash
-100005,2025-03-05,Leeds,Muffin,1,2.60,Contactless
-100006,2025-03-06,York,Soup,1,4.80,Contactless
-100007,2025-03-07,Bradford,Cappuccino,1,3.40,Contactless
-100008,2025-03-08,Leeds,Soup,1,4.80,Card
-100009,2025-03-09,Bradford,Tea,1,2.20,Contactless
-100010,2025-03-10,Bradford,Cold brew,1,3.80,Contactless
-100011,2025-03-11,York,Cold brew,1,3.80,Cash
-100012,2025-03-12,Leeds,Muffin,2,2.60,Contactless
-100013,2025-03-13,Leeds,Sandwich,1,5.50,Contactless
-100014,2025-03-14,Sheffield,Flat white,1,3.60,Contactless
-100015,2025-03-01,York,Sandwich,1,5.50,Cash
-100016,2025-03-02,Sheffield,Cappuccino,1,3.40,Card
-100017,2025-03-03,Sheffield,Soup,1,4.80,Contactless
-100018,2025-03-04,York,Sandwich,two,5.50,Contactless
-100019,2025-03-05,Leeds,Cappuccino,1,3.40,Card
-100020,2025-03-06,Leeds,Croissant,1,2.80,Contactless
-100021,2025-03-07,York,Cappuccino,1,3.40,App
-100022,2025-03-08,Sheffield,Tea,1,2.20,Contactless
-100023,2025-03-09,Leeds,Muffin,1,2.60,App
-100024,2025-03-10,Bradford,Cappuccino,1,3.40,Contactless
-100025,2025-03-11,Leeds,Cold brew,3,3.80,App
-100026,2025-03-12,York,Soup,1,4.80,App
-100027,2025-03-13,Hull,Sandwich,1,5.50,Contactless
-100028,2025-03-14,Sheffield,Cold brew,1,3.80,Cash
-100029,2025-03-01,Bradford,Soup,1,4.80,Card
-100030,2025-03-02,Leeds,Latte,1,3.40,Contactless
-100031,2025-03-03,Hull,Flat white,1,3.60,App
-100032,2025-03-04,York,Cappuccino,1,3.40,Cash
-100033,2025-03-05,Leeds,Soup,1,4.80,App
-100034,2025-03-06,York,Sandwich,1,5.50,Cash
-100035,2025-03-07,York,Cappuccino,2,3.40,Card
-100036,2025-03-08,Hull,Tea,1,2.20,App
-100037,2025-03-09,Bradford,Latte,2,3.40,App
-100038,2025-03-10,Bradford,Tea,2,2.20,Card
-100039,2025-03-11,Bradford,Cold brew,2,3.80,Contactless
-100040,2025-03-12,Leeds,Cappuccino,1,3.40,Cash
-100041,2025-03-13,Leeds,Sandwich,2,5.50,Contactless
-100042,2025-03-14,Leeds,Cappuccino,1,3.40,Contactless
-100043,2025-03-01,York,Flat white,1,,App
-100044,2025-03-02,York,Cold brew,2,3.80,Cash
-100045,2025-03-03,York,Tea,1,2.20,Card
-100046,2025-03-04,York,Tea,1,2.20,App
-100047,2025-03-05,York,Tea,1,2.20,Card
-100048,2025-03-06,York,Latte,1,3.40,App
-100049,2025-03-07,Leeds,Tea,1,2.20,Contactless
-100050,2025-03-08,Bradford,Cold brew,1,3.80,App
-100051,2025-03-09,York,Soup,1,4.80,Contactless
-100052,2025-03-10,Sheffield,Soup,2,4.80,Cash
-100053,2025-03-11,Hull,Soup,1,4.80,Contactless
-100054,2025-03-12,Leeds,Sandwich,2,5.50,Cash
-100055,2025-03-13,Leeds,Sandwich,2,5.50,Contactless
-100056,2025-03-14,Hull,Latte,1,3.40,Card
-100057,2025-03-01,Leeds,Sandwich,1,5.50,Contactless
-100058,2025-03-02,Leeds,Tea,1,2.20,Card
-100059,2025-03-03,Leeds,Tea,1,2.20,App
-100060,2025-03-04,Bradford,Tea,1,2.20,Cash
+100001,01/03/2025,Hull,Latte,1,3.4,Contactless
+100002,02/03/2025,Sheffield,Soup,2,4.8,Contactless
+100003,03/03/2025,York,Latte,1,3.4,Contactless
+100004,04/03/2025,Bradford,Muffin,1,2.6,Cash
+100005,05/03/2025,Leeds,Muffin,1,2.6,Contactless
+100006,06/03/2025,York,Soup,1,4.8,Contactless
+100007,07/03/2025,Bradford,Cappuccino,1,3.4,Contactless
+100008,08/03/2025,Leeds,Soup,1,4.8,Card
+100009,09/03/2025,Bradford,Tea,1,2.2,Contactless
+100010,10/03/2025,Bradford,Cold brew,1,3.8,Contactless
+100011,11/03/2025,York,Cold brew,1,3.8,Cash
+100012,12/03/2025,Leeds,Muffin,2,2.6,Contactless
+100013,13/03/2025,Leeds,Sandwich,1,5.5,Contactless
+100014,14/03/2025,Sheffield,Flat white,1,3.6,Contactless
+100015,01/03/2025,York,Sandwich,1,5.5,Cash
+100016,02/03/2025,Sheffield,Cappuccino,1,3.4,Card
+100017,03/03/2025,Sheffield,Soup,1,4.8,Contactless
+100018,04/03/2025,York,Sandwich,two,5.5,Contactless
+100019,05/03/2025,Leeds,Cappuccino,1,3.4,Card
+100020,06/03/2025,Leeds,Croissant,1,2.8,Contactless
+100021,07/03/2025,York,Cappuccino,1,3.4,App
+100022,08/03/2025,Sheffield,Tea,1,2.2,Contactless
+100023,09/03/2025,Leeds,Muffin,1,2.6,App
+100024,10/03/2025,Bradford,Cappuccino,1,3.4,Contactless
+100025,11/03/2025,Leeds,Cold brew,3,3.8,App
+100026,12/03/2025,York,Soup,1,4.8,App
+100027,13/03/2025,Hull,Sandwich,1,5.5,Contactless
+100028,14/03/2025,Sheffield,Cold brew,1,3.8,Cash
+100029,01/03/2025,Bradford,Soup,1,4.8,Card
+100030,02/03/2025,Leeds,Latte,1,3.4,Contactless
+100031,03/03/2025,Hull,Flat white,1,3.6,App
+100032,04/03/2025,York,Cappuccino,1,3.4,Cash
+100033,05/03/2025,Leeds,Soup,1,4.8,App
+100034,06/03/2025,York,Sandwich,1,5.5,Cash
+100035,07/03/2025,York,Cappuccino,2,3.4,Card
+100036,08/03/2025,Hull,Tea,1,2.2,App
+100037,09/03/2025,Bradford,Latte,2,3.4,App
+100038,10/03/2025,Bradford,Tea,2,2.2,Card
+100039,11/03/2025,Bradford,Cold brew,2,3.8,Contactless
+100040,12/03/2025,Leeds,Cappuccino,1,3.4,Cash
+100041,13/03/2025,Leeds,Sandwich,2,5.5,Contactless
+100042,14/03/2025,Leeds,Cappuccino,1,3.4,Contactless
+100043,01/03/2025,York,Flat white,1,,App
+100044,02/03/2025,York,Cold brew,2,3.8,Cash
+100045,03/03/2025,York,Tea,1,2.2,Card
+100046,04/03/2025,York,Tea,1,2.2,App
+100047,05/03/2025,York,Tea,1,2.2,Card
+100048,06/03/2025,York,Latte,1,3.4,App
+100049,07/03/2025,Leeds,Tea,1,2.2,Contactless
+100050,08/03/2025,Bradford,Cold brew,1,3.8,App
+100051,09/03/2025,York,Soup,1,4.8,Contactless
+100052,10/03/2025,Sheffield,Soup,2,4.8,Cash
+100053,11/03/2025,Hull,Soup,1,4.8,Contactless
+100054,12/03/2025,Leeds,Sandwich,2,5.5,Cash
+100055,13/03/2025,Leeds,Sandwich,2,5.5,Contactless
+100056,14/03/2025,Hull,Latte,1,3.4,Card
+100057,01/03/2025,Leeds,Sandwich,1,5.5,Contactless
+100058,02/03/2025,Leeds,Tea,1,2.2,Card
+100059,03/03/2025,Leeds,Tea,1,2.2,App
+100060,04/03/2025,Bradford,Tea,1,2.2,Cash
