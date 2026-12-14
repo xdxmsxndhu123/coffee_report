@@ -40,3 +40,5 @@ print(filtered_orders_comp)
 sales = [ ("Leeds", 1000), ("Hull", 1500), ("York", 500)]
 print(sorted(sales, key=lambda x: x[1], reverse=True))
 print(max(sales, key=lambda x: x[1]))
+
+# Review: The sorted version is clearer because it shows the entire sorted list, while max only shows the highest revenue store.
