@@ -1,0 +1,16 @@
+product_id,product_name,category,unit_price,unit_cost,is_active
+1,Latte,Hot drinks,3.4,0.85,1
+2,Flat white,Hot drinks,3.6,0.9,1
+3,Cappuccino,Hot drinks,3.4,0.85,1
+4,Americano,Hot drinks,2.9,0.55,1
+5,Tea,Hot drinks,2.2,0.3,1
+6,Hot chocolate,Hot drinks,3.2,0.95,1
+7,Cold brew,Cold drinks,3.8,1.1,1
+8,Iced latte,Cold drinks,3.9,1.15,1
+9,Croissant,Bakery,2.8,1.1,1
+10,Muffin,Bakery,2.6,0.95,1
+11,Cinnamon bun,Bakery,3.1,1.2,1
+12,Sandwich,Food,5.5,2.6,1
+13,Soup,Food,4.8,1.9,1
+14,Toastie,Food,5.2,2.3,1
+15,Pumpkin spice latte,Hot drinks,4.1,1.1,0
